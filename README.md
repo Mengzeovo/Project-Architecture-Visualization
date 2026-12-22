@@ -202,3 +202,7 @@ PYTHONPATH=src py -3 -m archviz.cli /path/to/project
 
 `archviz` 可以把“一个项目目录”转成“可追溯、可落地的架构图和图模型”，
 帮助团队更快理解和维护系统架构。
+
+## 许可
+
+本项目采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证：除 Anthropic, PBC 及其关联方等排除对象外，授予与 MIT 相同的权利；排除对象不获得任何授权。该许可证属于源码可用（source-available），并非 OSI 认可的开源许可证。
